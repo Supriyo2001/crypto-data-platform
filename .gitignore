@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Data
+data/
+logs/
+
+# Airflow
+airflow.db
+
+# OS
+.DS_Store
